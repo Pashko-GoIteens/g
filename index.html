@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Подарок для мамы</title>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            background: linear-gradient(135deg, #5ee7df, #b490ca);
+            background-size: 400% 400%;
+            animation: gradientMove 8s ease infinite;
+            font-family: Arial, sans-serif;
+        }
+
+        @keyframes gradientMove {
+            0% {background-position: 0% 50%;}
+            50% {background-position: 100% 50%;}
+            100% {background-position: 0% 50%;}
+        }
+
+        .links {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        a {
+            text-decoration: none;
+            font-size: 32px;
+            color: white;
+            padding: 10px 20px;
+            background: rgba(255,255,255,0.2);
+            border-radius: 12px;
+            backdrop-filter: blur(5px);
+            transition: transform 0.3s ease;
+        }
+
+        a:hover {
+            transform: scale(1.2);
+        }
+    </style>
+</head>
+<body>
+    <div class="links">
+        <a href="https://share.google/gQkAkZOpuzwV47Elo">Подарок 1</a>
+        <a href="https://share.google/5cThQYwKOo1EIQbT9">Подарок 2</a>
+        <a href="https://annika.com.ua/ua/p2834159738-zhenskij-mahrovyj-kostyum.html">Подарок 3</a>
+    </div>
+</body>
+</html>
